@@ -1,4 +1,5 @@
 # Hours and Minutes to Seconds Converter
+SIMPLE PROGRAM TO CONVERT HOURS WITH MINYTES TO SECONDS!
 
 ## Overview
 
